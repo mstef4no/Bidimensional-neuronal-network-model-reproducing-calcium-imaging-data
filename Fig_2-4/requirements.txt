@@ -1,0 +1,4 @@
+neuron>=8.2
+numpy
+scipy
+matplotlib

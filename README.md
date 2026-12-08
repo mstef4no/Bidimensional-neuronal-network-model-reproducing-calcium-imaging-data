@@ -2,7 +2,7 @@
 
 Code to reproduce the simulations and the raster plots of Fig 4 of
 
-> M. Stefano, A. Loppini et al., *Excitation/inhibition imbalance and altered network dynamics in neuronal cultures from an Alzheimer's disease mouse model*, PLOS ONE.
+> M. Stefano, A. Loppini et al., *Excitation/inhibition imbalance and altered network dynamics in neuronal cultures from an Alzheimer's disease mouse model*, (Currently submitted to PLoS ONE).
 
 The model is a network of 100 single-compartment Hodgkin-Huxley neurons implemented in NEURON + Python. There are 80 excitatory cells, 16 intrinsically bursting (IB) and 64 regular spiking (RS), and 20 fast spiking (FS) interneurons, with Gaussian distance-dependent connectivity of width σ. The excitation/inhibition balance is set by α, the ratio of inhibitory to excitatory synaptic charge. Equations and parameters are given in Materials and Methods and in the Appendix of the paper.
 

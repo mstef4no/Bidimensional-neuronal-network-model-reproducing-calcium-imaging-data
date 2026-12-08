@@ -38,7 +38,7 @@ The statistics of Fig 2 are reproduced by comparing WT and AD in each DIV range 
 | `rec` | Recording number, as in `Fig2A-D_<WT|AD>_recordings.txt` |
 | `r` | Pearson correlation coefficient |
 
-Histogramming these values with the bins above gives exactly the counts of the histogram files. A few pairs (at most 0.01%) have r < −0.75 and fall outside the range of the histograms. The mean of the coefficients of each recording gives `mean_r`.
+Histogramming these values with the bins above gives exactly the counts of the histogram files. The mean of the coefficients of each recording gives `mean_r`.
 
 The files can be read, for example, with
 ```python

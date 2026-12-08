@@ -74,6 +74,5 @@ python calibrate_weights.py
   - inhibitory charge equal to α times the excitatory (AMPA + NMDA) charge.
 - **Slow potassium current** in IB and RS cells: ḡ = 3 mS/cm², τ = 4 s.
 - **Background input.** Each cell receives an independent 25 Hz Poisson train on an AMPA synapse. Its weight is the one that makes an isolated cell fire at about 0.01 Hz, scaled by 1.2.
-- **Integration.** dt = 0.025 ms.
 
 

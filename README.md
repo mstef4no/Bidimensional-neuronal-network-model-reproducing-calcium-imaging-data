@@ -1,4 +1,4 @@
-# Network model – Fig 4
+# Network model 
 
 Code to reproduce the simulations and the raster plots of Fig 4 of
 

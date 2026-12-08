@@ -76,6 +76,4 @@ python calibrate_weights.py
 - **Background input.** Each cell receives an independent 25 Hz Poisson train on an AMPA synapse. Its weight is the one that makes an isolated cell fire at about 0.01 Hz, scaled by 1.2.
 - **Integration.** dt = 0.025 ms.
 
-## Data
 
-The experimental calcium imaging data of Fig 2 are in **[to complete]**.

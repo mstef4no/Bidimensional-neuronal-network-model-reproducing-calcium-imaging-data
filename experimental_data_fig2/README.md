@@ -39,12 +39,3 @@ The statistics of Fig 2 are reproduced by comparing WT and AD in each DIV range 
 | `r` | Pearson correlation coefficient |
 
 Histogramming these values with the bins above gives exactly the counts of the histogram files. The mean of the coefficients of each recording gives `mean_r`.
-
-The files can be read, for example, with
-```python
-import pandas as pd
-rec = pd.read_csv("Fig2A-D_WT_recordings.txt", sep="\t", comment="#")
-r = pd.read_csv("Fig2E-H_WT_DIV7-10_pairwise_r.txt.gz", sep="\t", comment="#")
-```
-
-The analysis methods (event detection, network events, ON phase, correlation) are described in Materials and Methods of the paper.
